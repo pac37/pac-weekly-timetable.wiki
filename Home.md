@@ -1,6 +1,6 @@
 # PAC Weekly Timetable
 
-PAC Weekly Timetable is a plugin for WordPress which allows you to create multiple timetables and publish them into post or pages. The content can be uptdated anytime trough the plugin's option panel.
+PAC Weekly Timetable is a plugin for WordPress which allows you to create multiple timetables and publish them into post or pages. The content can be updated anytime trough the plugin's option panel.
 
 ## Main features
 
@@ -14,10 +14,12 @@ PAC Weekly Timetable is a plugin for WordPress which allows you to create multip
 
 ## Documentation
 
-* [Jumpstart](#) **[TODO]**
+* [Installation](https://github.com/pac37/pac-weekly-timetable/wiki/Installation) 
 
-* [Options](#) **[TODO]**
+* [Quick Start](https://github.com/pac37/pac-weekly-timetable/wiki/Quick-Start)
 
-* [Layouts](#) **[TODO]**
+* [Options](https://github.com/pac37/pac-weekly-timetable/wiki/Options)
 
-* [Shortcodes](#) **[TODO]**
+* [Layouts](https://github.com/pac37/pac-weekly-timetable/wiki/Layouts)
+
+* [Shortcodes](https://github.com/pac37/pac-weekly-timetable/wiki/Shortcodes)
